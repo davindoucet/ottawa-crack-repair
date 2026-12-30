@@ -9,7 +9,7 @@ export function HeroSection() {
       <div className="relative mx-auto max-w-7xl px-4 py-16 md:py-24 lg:px-8 lg:py-32">
         <div className="max-w-2xl">
           <h1 className="text-balance text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
-            Foundation Crack Repair &amp; Driveway Sealing Ottawa — Free Contractor Referral
+            Free Contractor Referrals for Foundation Crack Repair &amp; Driveway Sealing in Ottawa
           </h1>
           <p className="mt-4 max-w-xl text-pretty text-base leading-relaxed text-primary-foreground/80 md:text-lg">
             Call 514-638-7382 or request a callback. We connect you with local contractors for foundation crack repair, basement waterproofing, and driveway sealing. Ottawa, Kanata, Nepean, Orleans, Barrhaven. No obligation.

@@ -52,8 +52,8 @@ export async function sendContactEmail(data: ContactPayload): Promise<{ ok: bool
         <p><strong>Service:</strong> ${escapeHtml(serviceLabel)}</p>
         <p><strong>Name:</strong> ${escapeHtml(data.name)}</p>
         <p><strong>Phone:</strong> ${escapeHtml(data.phone)}</p>
-        <p><strong>Email:</strong> ${data.email ? escapeHtml(data.email) : "—"}</p>
-        <p><strong>Preferred Contact:</strong> ${data.preferredContact ? escapeHtml(data.preferredContact) : "—"}</p>
+        <p><strong>Email:</strong> ${data.email ? escapeHtml(data.email) : "Not provided"}</p>
+        <p><strong>Preferred Contact:</strong> ${data.preferredContact ? escapeHtml(data.preferredContact) : "Not provided"}</p>
         <p><strong>Address/Neighborhood:</strong> ${escapeHtml(data.address)}</p>
         <p><strong>Issue:</strong></p>
         <pre style="white-space: pre-wrap; font-family: sans-serif;">${escapeHtml(data.issue)}</pre>

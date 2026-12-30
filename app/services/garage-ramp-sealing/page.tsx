@@ -14,7 +14,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "Garage Ramp Sealing Ottawa | Driveway & Apron Sealcoat Referral | Call 514-638-7382",
   description:
-    "Garage ramp sealing Ottawa. Free referral—we connect you with local contractors for garage apron sealing, driveway sealing & asphalt maintenance. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Garage ramp sealing Ottawa. Get a free referral to local contractors for garage apron sealing, driveway sealing & asphalt maintenance. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["garage ramp sealing Ottawa", "garage apron sealing Ottawa", "driveway sealing Ottawa"],
   openGraph: { url: `${SITE_URL}/services/garage-ramp-sealing`, title: "Garage Ramp Sealing Ottawa | Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/services/garage-ramp-sealing` },

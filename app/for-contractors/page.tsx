@@ -13,7 +13,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "For Contractors | Join Our Ottawa Crack Repair Referral Network",
   description:
-    "Join our referral network. We connect Ottawa homeowners with local foundation repair contractors. Apply for qualified leads—crack injection, waterproofing, driveway sealing. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Join our referral network. We connect Ottawa homeowners with local foundation repair contractors. Apply to receive qualified leads for crack injection, waterproofing, and driveway sealing. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["contractor referral Ottawa", "foundation repair leads Ottawa", "join referral network Ottawa"],
   openGraph: { url: `${SITE_URL}/for-contractors`, title: "For Contractors | Ottawa Crack Repair Referral Network" },
   alternates: { canonical: `${SITE_URL}/for-contractors` },
@@ -35,7 +35,7 @@ const offerings = [
     icon: ClipboardList,
     title: "Intake & scheduling help",
     description:
-      "We handle initial intake—location, issue description, contact info—and pass qualified requests to you.",
+      "We collect the location, issue description, and contact details, then pass qualified requests to you.",
   },
   {
     icon: Calendar,

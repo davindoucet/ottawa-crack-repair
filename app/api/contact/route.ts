@@ -36,7 +36,7 @@ export async function POST(request: Request) {
   try {
     const body = await request.json()
 
-    // Honeypot: if company_website is filled, it's spam — return ok but do nothing
+    // If the honeypot is filled, return ok without processing the submission
     if (body.company_website && String(body.company_website).trim()) {
       return NextResponse.json({ success: true }, { status: 200 })
     }

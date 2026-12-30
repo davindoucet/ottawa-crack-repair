@@ -5,7 +5,7 @@ import { SITE_URL } from "@/lib/seo"
 export const metadata = {
   title: "Foundation Crack Repair Ottawa | Free Contractor Referral | Call 514-638-7382",
   description:
-    "Foundation crack repair Ottawa & driveway sealing. Free referral—we connect you with local contractors. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382. No obligation.",
+    "Foundation crack repair Ottawa & driveway sealing. Get a free referral to local contractors. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382. No obligation.",
   keywords: [
     "foundation crack repair Ottawa",
     "driveway sealing Ottawa",
@@ -43,8 +43,8 @@ export default function HomePage() {
       <section className="bg-background py-12 md:py-16">
         <div className="mx-auto max-w-3xl px-4 lg:px-8">
           <p className="text-center text-base leading-relaxed text-muted-foreground">
-            <strong>Foundation crack repair Ottawa</strong> and driveway sealing
-            referrals—free, no obligation. Ottawa Crack Repair Network is a
+            Referrals for <strong>foundation crack repair in Ottawa</strong> and driveway sealing
+            are free, with no obligation. Ottawa Crack Repair Network is a
             contractor referral service. We match homeowners in Ottawa, Kanata,
             Nepean, Orleans, and Barrhaven with local specialists.{" "}
             <Link href="/foundation" className="font-medium text-navy hover:text-navy-light">

@@ -30,7 +30,7 @@ const services = [
     icon: Wrench,
     title: "Crack Injection (Epoxy & Polyurethane)",
     description:
-      "We connect you with contractors who provide crack injection—one of the most effective methods for repairing foundation cracks. Contractors in our network use professional-grade epoxy and polyurethane resins to seal cracks from the inside, restoring structural integrity and preventing water penetration.",
+      "We connect you with contractors who provide crack injection, one of the most effective methods for repairing foundation cracks. Contractors in our network use professional-grade epoxy and polyurethane resins to seal cracks from the inside, restoring structural integrity and preventing water penetration.",
     features: [
       "Epoxy injection for structural cracks",
       "Polyurethane injection for leaking cracks",
@@ -87,7 +87,7 @@ export default function ServicesPage() {
               Ottawa Crack Repair Network connects homeowners in Ottawa, Kanata, Nepean,
               Orleans, and Barrhaven with local contractors who specialize in foundation
               crack repair, basement waterproofing, and leak repair. We are a referral
-              service—we do not perform repairs. We match you with independent contractors
+              service. We do not perform repairs. We match you with independent contractors
               who provide quotes and perform the work. Whether you need{" "}
               <Link href="/services/crack-injection" className="font-medium text-navy hover:text-navy-light">
                 crack injection in Ottawa

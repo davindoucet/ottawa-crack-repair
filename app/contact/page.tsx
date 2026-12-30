@@ -84,7 +84,7 @@ export default async function ContactPage({
             <p className="text-base leading-relaxed text-muted-foreground">
               Need foundation crack repair or driveway sealing in Ottawa? We
               connect homeowners with local contractors for both services. We are
-              a referral service—we do not perform repairs. Request a callback or
+              a referral service. We do not perform repairs. Request a callback or
               call us. There is no cost and no obligation.
             </p>
           </div>

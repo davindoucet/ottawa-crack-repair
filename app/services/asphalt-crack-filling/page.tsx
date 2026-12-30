@@ -14,7 +14,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "Asphalt Crack Filling Ottawa | Driveway Crack Repair Referral | Call 514-638-7382",
   description:
-    "Asphalt crack filling Ottawa. Free referral—we connect you with local contractors for driveway crack repair, sealcoating & asphalt maintenance. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Asphalt crack filling Ottawa. Get a free referral to local contractors for driveway crack repair, sealcoating & asphalt maintenance. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["asphalt crack filling Ottawa", "driveway crack repair Ottawa", "sealcoating Ottawa", "asphalt repair Ottawa"],
   openGraph: { url: `${SITE_URL}/services/asphalt-crack-filling`, title: "Asphalt Crack Filling Ottawa | Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/services/asphalt-crack-filling` },

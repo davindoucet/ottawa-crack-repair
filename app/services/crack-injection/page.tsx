@@ -13,7 +13,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "Crack Injection Ottawa | Epoxy & Polyurethane Foundation Repair | Call 514-638-7382",
   description:
-    "Crack injection Ottawa for foundation repair. Free referral—we connect you with local contractors who use epoxy and polyurethane to seal cracks. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Crack injection Ottawa for foundation repair. Get a free referral to local contractors who use epoxy and polyurethane to seal cracks. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["crack injection Ottawa", "epoxy crack injection Ottawa", "polyurethane crack repair Ottawa", "foundation crack repair Ottawa"],
   openGraph: { url: `${SITE_URL}/services/crack-injection`, title: "Crack Injection Ottawa | Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/services/crack-injection` },

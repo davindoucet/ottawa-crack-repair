@@ -7,7 +7,7 @@ const unsplash = (id: string, w = 1200) =>
   `https://images.unsplash.com/photo-${id}?w=${w}&q=80&fit=crop`
 
 export const images = {
-  /** Hero: house exterior / home — good for “foundation & driveway” vibe */
+  /** House exterior for the foundation and driveway hero image */
   hero: unsplash("1600585154340-24831338b3fa", 1400),
   /** Foundation: concrete / basement wall / structural */
   foundation: unsplash("1558618666-fcd25c85cd64", 1200),

@@ -15,7 +15,7 @@ import { images } from "@/lib/images"
 export const metadata: Metadata = {
   title: "Driveway Sealing Ottawa | Asphalt Crack Repair & Patch Referral | Call 514-638-7382",
   description:
-    "Driveway sealing Ottawa. Free referral—we connect you with local contractors for asphalt crack filling, patch repair & garage ramp sealing. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382.",
+    "Driveway sealing Ottawa. Get a free referral to local contractors for asphalt crack filling, patch repair & garage ramp sealing. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382.",
   keywords: ["driveway sealing Ottawa", "asphalt crack repair Ottawa", "driveway crack repair Ottawa", "garage ramp sealing Ottawa"],
   openGraph: { url: `${SITE_URL}/driveway`, title: "Driveway Sealing Ottawa | Free Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/driveway` },
@@ -95,7 +95,7 @@ export default function DrivewayPage() {
           <div className="relative mb-10 aspect-[16/9] w-full overflow-hidden rounded-lg border border-border">
             <Image
               src={images.driveway}
-              alt="Asphalt driveway — driveway sealing and crack repair Ottawa"
+              alt="Asphalt driveway in Ottawa"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 896px"
@@ -135,7 +135,7 @@ export default function DrivewayPage() {
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
             Pricing varies by driveway size, condition, and repair needs. You
             will receive a quote from the contractor after they review your
-            property. We do not display or provide pricing—all quotes come
+            property. We do not display or provide pricing. All quotes come
             directly from the contractor you are matched with.
           </p>
 

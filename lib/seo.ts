@@ -46,7 +46,7 @@ export function getOrganizationSchema() {
     "@id": `${SITE_URL}/#organization`,
     name: SITE_NAME,
     description:
-      "Free referral service connecting Ottawa homeowners with local contractors for foundation crack repair, basement waterproofing, driveway sealing, and asphalt crack repair. We do not perform repairs—we connect you with licensed contractors.",
+      "Free referral service connecting Ottawa homeowners with local contractors for foundation crack repair, basement waterproofing, driveway sealing, and asphalt crack repair. We do not perform repairs. We connect you with licensed contractors.",
     url: SITE_URL,
     telephone: PHONE,
     email: undefined as string | undefined,

@@ -15,7 +15,7 @@ import { images } from "@/lib/images"
 export const metadata: Metadata = {
   title: "Foundation Crack Repair Ottawa | Basement & Waterproofing Referral | Call 514-638-7382",
   description:
-    "Foundation crack repair Ottawa. Free referral—we connect you with local contractors for crack injection, basement waterproofing & leak repair. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382.",
+    "Foundation crack repair Ottawa. Get a free referral to local contractors for crack injection, basement waterproofing & leak repair. Ottawa, Kanata, Nepean, Orleans, Barrhaven. Call 514-638-7382.",
   keywords: ["foundation crack repair Ottawa", "basement waterproofing Ottawa", "crack injection Ottawa", "foundation repair Ottawa"],
   openGraph: { url: `${SITE_URL}/foundation`, title: "Foundation Crack Repair Ottawa | Free Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/foundation` },
@@ -95,7 +95,7 @@ export default function FoundationPage() {
           <div className="relative mb-10 aspect-[16/9] w-full overflow-hidden rounded-lg border border-border">
             <Image
               src={images.foundation}
-              alt="Concrete foundation and basement — foundation crack repair Ottawa"
+              alt="Concrete foundation and basement in Ottawa"
               fill
               className="object-cover"
               sizes="(max-width: 768px) 100vw, 896px"

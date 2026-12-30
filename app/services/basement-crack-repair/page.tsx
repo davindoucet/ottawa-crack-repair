@@ -14,7 +14,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "Basement Crack Repair Ottawa | Foundation & Wall Crack Referral | Call 514-638-7382",
   description:
-    "Basement crack repair Ottawa. Free referral—we connect you with local contractors for foundation wall crack repair, crack injection & basement leak repair. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Basement crack repair Ottawa. Get a free referral to local contractors for foundation wall crack repair, crack injection & basement leak repair. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["basement crack repair Ottawa", "foundation wall crack Ottawa", "basement leak repair Ottawa"],
   openGraph: { url: `${SITE_URL}/services/basement-crack-repair`, title: "Basement Crack Repair Ottawa | Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/services/basement-crack-repair` },

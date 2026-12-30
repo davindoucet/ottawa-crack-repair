@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { area } = await params
   const name = getAreaName(area)
   const title = `Foundation Crack Repair ${name} | Driveway Sealing ${name} | Free Referral`
-  const description = `Foundation crack repair and driveway sealing ${name}. Free referral—we connect ${name} homeowners with local contractors. Call 514-638-7382. No obligation.`
+  const description = `Get a free referral to a local contractor for foundation crack repair or driveway sealing in ${name}. Call 514-638-7382. No obligation.`
   return {
     title,
     description,
@@ -71,7 +71,7 @@ export default async function AreaPage({ params }: Props) {
             Foundation Crack Repair &amp; Driveway Sealing in {name}
           </h1>
           <p className="mt-4 max-w-xl text-primary-foreground/80">
-            We connect {name} homeowners with local contractors for foundation crack repair, basement waterproofing, and driveway sealing. Free referral—call or request a callback.
+            We connect {name} homeowners with local contractors for foundation crack repair, basement waterproofing, and driveway sealing. Call or request a callback for a free referral.
           </p>
         </div>
       </section>
@@ -80,7 +80,7 @@ export default async function AreaPage({ params }: Props) {
         <div className="mx-auto max-w-3xl px-4 lg:px-8">
           <h2 className="text-xl font-bold text-foreground">Serving {name} &amp; the Ottawa Region</h2>
           <p className="mt-3 text-base leading-relaxed text-muted-foreground">
-            Ottawa Crack Repair Network is a free referral service. We match homeowners in {name}, Ottawa, Kanata, Nepean, Orleans, and Barrhaven with licensed contractors who perform foundation crack repair, crack injection, basement waterproofing, driveway sealing, and asphalt crack filling. We do not perform repairs—we connect you with a local specialist who will assess your property, provide a quote, and do the work.
+            Ottawa Crack Repair Network is a free referral service. We match homeowners in {name}, Ottawa, Kanata, Nepean, Orleans, and Barrhaven with licensed contractors who perform foundation crack repair, crack injection, basement waterproofing, driveway sealing, and asphalt crack filling. We do not perform repairs. We connect you with a local specialist who will assess your property, provide a quote, and do the work.
           </p>
           <p className="mt-4 text-base leading-relaxed text-muted-foreground">
             Whether you need foundation crack repair, basement waterproofing, or driveway sealing in {name}, request a callback or call us. We respond quickly and connect you with a contractor who serves your area. No cost, no obligation.

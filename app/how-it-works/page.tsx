@@ -35,7 +35,7 @@ const steps = [
     step: "02",
     title: "We Match You With a Local Contractor",
     description:
-      "We share your request with a contractor in our network who serves your area and handles the type of work you need. We do not perform repairs—we make the connection.",
+      "We share your request with a contractor in our network who serves your area and handles the type of work you need. We only make referrals. We do not perform repairs.",
   },
   {
     icon: CalendarCheck,

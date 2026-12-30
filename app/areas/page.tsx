@@ -31,7 +31,7 @@ export default function AreasIndexPage() {
       <section className="bg-navy-dark py-16 text-primary-foreground md:py-20">
         <div className="mx-auto max-w-7xl px-4 lg:px-8">
           <h1 className="text-3xl font-bold tracking-tight md:text-4xl">
-            Service Areas — Ottawa Region
+            Service Areas in the Ottawa Region
           </h1>
           <p className="mt-4 max-w-xl text-primary-foreground/80">
             We connect homeowners across the Ottawa region with local contractors for foundation crack repair and driveway sealing. Free referral in every area listed below.
@@ -50,7 +50,7 @@ export default function AreasIndexPage() {
                 >
                   <MapPin className="size-5 shrink-0 text-navy" />
                   <span className="font-medium">
-                    Foundation &amp; Driveway — {name}
+                    Foundation &amp; Driveway Services in {name}
                   </span>
                 </Link>
               </li>

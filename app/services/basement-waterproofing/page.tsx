@@ -13,7 +13,7 @@ import { SITE_URL, getBreadcrumbSchema } from "@/lib/seo"
 export const metadata: Metadata = {
   title: "Basement Waterproofing Ottawa | Interior & Exterior Solutions | Call 514-638-7382",
   description:
-    "Basement waterproofing Ottawa. Free referral—we connect you with local contractors for interior drainage, sump pumps & exterior membranes. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
+    "Basement waterproofing Ottawa. Get a free referral to local contractors for interior drainage, sump pumps & exterior membranes. Ottawa, Kanata, Nepean, Orleans, Barrhaven.",
   keywords: ["basement waterproofing Ottawa", "basement waterproofing", "sump pump Ottawa", "interior drainage Ottawa"],
   openGraph: { url: `${SITE_URL}/services/basement-waterproofing`, title: "Basement Waterproofing Ottawa | Contractor Referral" },
   alternates: { canonical: `${SITE_URL}/services/basement-waterproofing` },
